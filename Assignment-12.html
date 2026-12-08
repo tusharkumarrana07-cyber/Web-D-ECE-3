@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table</title>
+  <style>
+    table { border-collapse: collapse; width: 60%; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+    thead { background: #1f3a5f; color: #fff; }
+    tfoot { background: #e5e7eb; font-weight: bold; }
+    caption { font-weight: bold; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <table>
+    <caption>Student Marks Report</caption>
+    <thead>
+      <tr><th scope="col">Roll No</th><th scope="col">Name</th>
+          <th scope="col">Maths</th><th scope="col">Science</th><th scope="col">Total</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Aman</td><td>85</td><td>90</td><td>175</td></tr>
+      <tr><td>2</td><td>Riya</td><td>78</td><td>88</td><td>166</td></tr>
+      <tr><td>3</td><td>Karan</td><td>92</td><td>81</td><td>173</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="2">Class Average</td><td>85</td><td>86.3</td><td>171.3</td></tr>
+    </tfoot>
+  </table>
+</body>
+</html>

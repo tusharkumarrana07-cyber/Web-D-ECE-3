@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nested and Responsive Tables</title>
+  <style>
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #444; padding: 8px; text-align: left; }
+    th { background: #1f3a5f; color: #fff; }
+    .inner th { background: #3b6ea5; }
+    .table-wrap { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h2>Nested Table</h2>
+  <table>
+    <tr><th>Student</th><th>Subjects and Marks</th></tr>
+    <tr>
+      <td>Aman</td>
+      <td>
+        <table class="inner">
+          <tr><th>Subject</th><th>Marks</th></tr>
+          <tr><td>Maths</td><td>85</td></tr>
+          <tr><td>Science</td><td>90</td></tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+
+  <h2>Responsive Table (scrolls horizontally on mobile)</h2>
+  <div class="table-wrap">
+    <table style="min-width: 700px;">
+      <tr><th>ID</th><th>Name</th><th>Course</th><th>City</th><th>Phone</th><th>Email</th></tr>
+      <tr><td>101</td><td>Riya</td><td>BCA</td><td>Delhi</td><td>9876543210</td><td>riya@mail.com</td></tr>
+      <tr><td>102</td><td>Karan</td><td>BBA</td><td>Noida</td><td>9123456780</td><td>karan@mail.com</td></tr>
+    </table>
+  </div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Select, Textarea and Buttons</title></head>
+<body>
+  <h1>Feedback Form</h1>
+  <form action="#" method="post">
+
+    <p><label for="course">Select Course:</label>
+      <select id="course" name="course">
+        <option value="">-- Choose --</option>
+        <option value="bca">BCA</option>
+        <option value="bba" selected>BBA</option>
+        <option value="bcom">B.Com</option>
+      </select></p>
+
+    <p><label for="city">City (grouped options):</label>
+      <select id="city" name="city">
+        <optgroup label="North">
+          <option>Delhi</option>
+          <option>Chandigarh</option>
+        </optgroup>
+        <optgroup label="South">
+          <option>Chennai</option>
+          <option>Bengaluru</option>
+        </optgroup>
+      </select></p>
+
+    <p><label for="skills">Skills (hold Ctrl to select many):</label><br>
+      <select id="skills" name="skills" multiple size="4">
+        <option>HTML</option><option>CSS</option>
+        <option>JavaScript</option><option>Python</option>
+      </select></p>
+
+    <p><label for="lang">Favourite language (datalist):</label>
+      <input list="langs" id="lang" name="lang">
+      <datalist id="langs">
+        <option value="Hindi"><option value="English"><option value="Tamil">
+      </datalist></p>
+
+    <p><label for="msg">Your Feedback:</label><br>
+      <textarea id="msg" name="msg" rows="5" cols="40" maxlength="300"
+                placeholder="Write here..."></textarea></p>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" onclick="alert('Button clicked!')">Click Me</button>
+  </form>
+</body>
+</html>

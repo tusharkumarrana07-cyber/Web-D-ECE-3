@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Semantic Elements</title></head>
+<body>
+  <header>
+    <h1>Tech Blog</h1>
+    <nav>
+      <a href="#home">Home</a> | <a href="#posts">Posts</a> | <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>What is HTML5?</h2>
+      <p>HTML5 introduced meaningful structural tags.</p>
+      <figure>
+        <img src="html5.png" alt="HTML5 logo" width="120">
+        <figcaption>Fig 1: HTML5 logo</figcaption>
+      </figure>
+      <section>
+        <h3>Benefits</h3>
+        <p>Better accessibility and SEO.</p>
+      </section>
+    </article>
+
+    <aside>
+      <h3>Related Links</h3>
+      <p>Learn CSS and JavaScript next.</p>
+    </aside>
+  </main>
+
+  <footer><p>&copy; 2026 Tech Blog</p></footer>
+
+  <!-- Non-semantic version (no meaning for browsers or screen readers) -->
+  <div id="header"><div class="nav"><span>Menu</span></div></div>
+  <div id="content"><div class="post">Some content</div></div>
+  <div id="footer">Footer text</div>
+</body>
+</html>

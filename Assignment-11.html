@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Page</title>
+  <style>
+    .skip-link { position:absolute; left:-999px; }
+    .skip-link:focus { left:10px; top:10px; background:#ffe; padding:6px; }
+    a:focus, button:focus, input:focus { outline: 3px solid #e11d48; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <h1>Accessible Website</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#main" aria-current="page">Home</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h2>Informative Image</h2>
+    <img src="chart.png" alt="Bar chart: sales rose 20% in 2026">
+
+    <h2>Decorative Image</h2>
+    <img src="line.png" alt="" role="presentation">
+
+    <h2 id="contact">Contact Form</h2>
+    <form>
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" required aria-describedby="hint">
+      <small id="hint">We never share your email.</small>
+      <button type="submit" aria-label="Submit contact form">Send</button>
+    </form>
+
+    <p role="alert">Form errors appear here.</p>
+    <p><a href="report.pdf">Download annual report (PDF, 2 MB)</a></p>
+  </main>
+
+  <footer><p>&copy; 2026</p></footer>
+</body>
+</html>

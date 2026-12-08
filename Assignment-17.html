@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Validation</title>
+  <style>
+    input:invalid { border: 2px solid red; }
+    input:valid   { border: 2px solid green; }
+  </style>
+</head>
+<body>
+  <h1>Sign Up</h1>
+  <form action="submit.php" method="post" autocomplete="on" novalidate="false" target="_self">
+
+    <p><label for="user">Username (4-12 letters/digits):</label>
+       <input type="text" id="user" name="user" required minlength="4" maxlength="12"
+              pattern="[A-Za-z0-9]+" title="Only letters and digits" autofocus></p>
+
+    <p><label for="mail">Email:</label>
+       <input type="email" id="mail" name="mail" required placeholder="name@example.com"></p>
+
+    <p><label for="pwd">Password (min 8 characters):</label>
+       <input type="password" id="pwd" name="pwd" required minlength="8"></p>
+
+    <p><label for="mob">Mobile (10 digits):</label>
+       <input type="tel" id="mob" name="mob" pattern="[0-9]{10}" required></p>
+
+    <p><label for="age">Age (18-60):</label>
+       <input type="number" id="age" name="age" min="18" max="60" step="1" required></p>
+
+    <p><label for="site">Website (optional):</label>
+       <input type="url" id="site" name="site"></p>
+
+    <p><label for="ro">Country (read-only):</label>
+       <input type="text" id="ro" value="India" readonly></p>
+
+    <p><label for="dis">Disabled field:</label>
+       <input type="text" id="dis" value="Cannot edit" disabled></p>
+
+    <p><input type="checkbox" id="agree" name="agree" required>
+       <label for="agree">I agree to the terms</label></p>
+
+    <button type="submit">Sign Up</button>
+  </form>
+</body>
+</html>

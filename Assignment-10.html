@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Multimedia</title></head>
+<body>
+  <h2>Image</h2>
+  <figure>
+    <img src="images/nature.jpg" alt="Green hills at sunrise" width="400">
+    <figcaption>Nature photograph</figcaption>
+  </figure>
+
+  <h2>Video</h2>
+  <video width="400" controls poster="images/poster.jpg">
+    <source src="media/sample.mp4" type="video/mp4">
+    <source src="media/sample.webm" type="video/webm">
+    <track src="media/captions.vtt" kind="captions" srclang="en" label="English">
+    Your browser does not support the video tag.
+  </video>
+
+  <h2>Audio</h2>
+  <audio controls>
+    <source src="media/song.mp3" type="audio/mpeg">
+    <source src="media/song.ogg" type="audio/ogg">
+    Your browser does not support the audio tag.
+  </audio>
+
+  <h2>YouTube Video</h2>
+  <iframe width="560" height="315"
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="YouTube video player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; picture-in-picture"
+          allowfullscreen></iframe>
+</body>
+</html>
